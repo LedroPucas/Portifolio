@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Montserrat', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px; /* Base font size */
+}
+
+body {
+  background-color: #0F0F0F;
+  overflow-x: hidden; /* Previne scroll horizontal */
+  line-height: 1.6;
+}
+
+/* Configurações globais de responsividade */
+img, video, iframe {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Breakpoints padrão */
+/* Mobile: até 480px */
+/* Tablet: 481px - 768px */
+/* Desktop: 769px+ */
+
+/* Utilitários responsivos */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+@media (max-width: 480px) {
+  html {
+    font-size: 14px;
+  }
+  
+  .container {
+    padding: 0 15px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .container {
+    padding: 0 40px;
+  }
+}
+

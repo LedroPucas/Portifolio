@@ -1,0 +1,181 @@
+footer {
+    height: 100px;
+    width: 100%;
+    background-color: #000000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5%;
+    color: #ffffff;
+}
+
+.footer-text {
+    margin-left: 130px;
+    font-size: 0.9rem;
+    color: #ccc;
+}
+
+.footer-nav {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin-right: 130px;
+}
+
+.footer-nav button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer-nav button:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    transform: translateY(-2px);
+}
+
+.footer-nav button img {
+    width: 40px;
+    height: 40px;
+    filter: invert(1); /* Torna os SVGs brancos */
+    transition: filter 0.3s ease;
+}
+
+.footer-nav button:hover img {
+    filter: invert(0.7); /* Torna os SVGs um pouco mais escuros no hover */
+}
+
+/* Para desktops grandes */
+@media (min-width: 1200px) {
+    footer {
+        padding: 0 8%;
+    }
+    
+    .footer-text {
+        font-size: 1rem;
+    }
+    
+    .footer-nav button img {
+        width: 28px;
+        height: 28px;
+    }
+}
+
+/* Para tablets grandes */
+@media (max-width: 1024px) {
+    footer {
+        padding: 0 6%;
+    }
+    
+    .footer-nav {
+        gap: 18px;
+    }
+    
+    .footer-nav button img {
+        width: 26px;
+        height: 26px;
+    }
+}
+
+/* Responsivo para tablets */
+@media (max-width: 768px) {
+    footer {
+        flex-direction: column;
+        gap: 15px;
+        height: auto;
+        padding: 25px 5%;
+        text-align: center;
+    }
+    
+    .footer-text {
+        font-size: 0.85rem;
+        order: 2;
+    }
+    
+    .footer-nav {
+        gap: 20px;
+        order: 1;
+        justify-content: center;
+    }
+    
+    .footer-nav button {
+        padding: 10px;
+    }
+    
+    .footer-nav button img {
+        width: 24px;
+        height: 24px;
+    }
+}
+
+/* Para celulares grandes */
+@media (max-width: 600px) {
+    footer {
+        padding: 20px 4%;
+        gap: 12px;
+    }
+    
+    .footer-text {
+        font-size: 0.8rem;
+    }
+    
+    .footer-nav {
+        gap: 18px;
+    }
+    
+    .footer-nav button img {
+        width: 22px;
+        height: 22px;
+    }
+}
+
+/* Para celulares */
+@media (max-width: 480px) {
+    footer {
+        padding: 18px 3%;
+        gap: 10px;
+    }
+    
+    .footer-text {
+        font-size: 0.75rem;
+        line-height: 1.4;
+    }
+    
+    .footer-nav {
+        gap: 15px;
+    }
+    
+    .footer-nav button {
+        padding: 8px;
+    }
+    
+    .footer-nav button img {
+        width: 20px;
+        height: 20px;
+    }
+}
+
+/* Para celulares muito pequenos */
+@media (max-width: 360px) {
+    footer {
+        padding: 15px 2%;
+    }
+    
+    .footer-text {
+        font-size: 0.7rem;
+    }
+    
+    .footer-nav {
+        gap: 12px;
+    }
+    
+    .footer-nav button img {
+        width: 18px;
+        height: 18px;
+    }
+}

@@ -1,0 +1,364 @@
+.qualifications {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0 15%;
+}
+
+.qualifications-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin-top: 50px;
+}
+
+.Buttons {
+    margin-top: 50px;
+    margin-bottom: 40px;
+    width: 40%;
+    display: flex;
+    justify-content: space-around;
+}
+
+.title{
+    font-size: 2rem;
+    background: linear-gradient(135deg, #510915 20%, #784049 80%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent;
+}
+
+.Buttons a {
+    width: 100%;
+    text-align: center;
+    padding: 10px;
+    text-decoration: none;
+    color: #353535;
+}
+
+.Buttons a.active {
+    color: #D9D9D9;
+}
+
+.timeline-container {
+    position: relative;
+    width: 100%;
+    padding: 20px 0;
+}
+
+.vertical-line {
+    position: absolute;
+    left: 50%;
+    top: 0;
+    width: 2px;
+    height: 100%;
+    background-color: #ccc;
+    transform: translateX(-50%);
+    z-index: 1;
+}
+
+.timeline-item {
+    position: relative;
+    display: flex;
+    width: 100%;
+    margin: 20px 0;
+    opacity: 0;
+    transform: translateY(-30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.timeline-item.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.timeline-item::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 20px;
+    height: 20px;
+    background-color: #ccc;
+    border-radius: 50%;
+    z-index: 2;
+}
+
+.timeline-content {
+    width: calc(50% - 40px);
+    padding: 0 20px;
+    color: #fafafa;
+}
+
+.timeline-item.left {
+    justify-content: flex-start;
+}
+
+.timeline-item.right {
+    justify-content: flex-end;
+}
+
+.timeline-item.left .timeline-content {
+    text-align: right;
+}
+
+.timeline-item.right .timeline-content {
+    text-align: left;
+}
+
+.timeline-content h3 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+.timeline-content p {
+    margin: 5px 0;
+    font-size: 1rem;
+}
+
+.timeline-content span {
+    font-size: 0.9rem;
+    color: #aaa;
+}
+
+/* Para desktops grandes */
+@media (min-width: 1200px) {
+    .qualifications {
+        padding: 0 20%;
+    }
+    
+    .title {
+        font-size: 2.5rem;
+    }
+    
+    .Buttons {
+        width: 35%;
+    }
+    
+    .timeline-content h3 {
+        font-size: 1.8rem;
+    }
+    
+    .timeline-content p {
+        font-size: 1.1rem;
+    }
+}
+
+/* Para tablets grandes */
+@media (max-width: 1024px) {
+    .qualifications {
+        padding: 0 10%;
+        min-height: 100vh;
+    }
+    
+    .title {
+        font-size: 2.2rem;
+    }
+    
+    .Buttons {
+        width: 50%;
+        margin-top: 40px;
+        margin-bottom: 30px;
+    }
+    
+    .timeline-content h3 {
+        font-size: 1.6rem;
+    }
+    
+    .timeline-content p {
+        font-size: 1rem;
+    }
+}
+
+/* Media Queries para Responsividade */
+@media (max-width: 768px) {
+    .qualifications {
+        padding: 80px 5% 50px;
+        height: auto;
+        min-height: 90vh;
+    }
+    
+    .title {
+        font-size: 1.8rem;
+        text-align: center;
+    }
+
+    .Buttons {
+        width: 90%;
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 30px;
+        margin-bottom: 40px;
+    }
+    
+    .Buttons a {
+        padding: 12px;
+        border-radius: 5px;
+        background-color: rgba(255, 255, 255, 0.05);
+        transition: background-color 0.3s ease;
+    }
+    
+    .Buttons a.active {
+        background-color: rgba(255, 255, 255, 0.1);
+    }
+
+    .vertical-line {
+        left: 20px;
+        transform: translateX(0);
+    }
+
+    .timeline-item::after {
+        left: 20px;
+        transform: translateX(-50%);
+        width: 16px;
+        height: 16px;
+    }
+
+    .timeline-item,
+    .timeline-item.left,
+    .timeline-item.right {
+        justify-content: flex-start;
+        margin: 15px 0;
+    }
+
+    .timeline-content {
+        width: 100%;
+        padding-left: 45px;
+        padding-right: 10px;
+    }
+
+    .timeline-item.left .timeline-content,
+    .timeline-item.right .timeline-content {
+        text-align: left;
+        margin-left: 0;
+    }
+    
+    .timeline-content h3 {
+        font-size: 1.3rem;
+        margin-bottom: 8px;
+    }
+    
+    .timeline-content p {
+        font-size: 0.9rem;
+        margin: 3px 0;
+    }
+    
+    .timeline-content span {
+        font-size: 0.8rem;
+    }
+}
+
+/* Para celulares grandes */
+@media (max-width: 600px) {
+    .qualifications {
+        padding: 70px 4% 40px;
+    }
+    
+    .title {
+        font-size: 1.6rem;
+    }
+    
+    .Buttons {
+        width: 95%;
+        margin-top: 25px;
+        margin-bottom: 35px;
+    }
+    
+    .Buttons a {
+        padding: 10px;
+        font-size: 0.9rem;
+    }
+    
+    .timeline-content {
+        padding-left: 40px;
+    }
+    
+    .timeline-content h3 {
+        font-size: 1.2rem;
+    }
+    
+    .timeline-content p {
+        font-size: 0.85rem;
+    }
+}
+
+/* Para celulares */
+@media (max-width: 480px) {
+    .qualifications {
+        padding: 60px 3% 30px;
+    }
+    
+    .title {
+        font-size: 1.4rem;
+    }
+    
+    .Buttons {
+        margin-top: 20px;
+        margin-bottom: 30px;
+        gap: 8px;
+    }
+    
+    .Buttons a {
+        padding: 8px;
+        font-size: 0.85rem;
+    }
+    
+    .vertical-line {
+        left: 15px;
+    }
+    
+    .timeline-item::after {
+        left: 15px;
+        width: 14px;
+        height: 14px;
+    }
+    
+    .timeline-content {
+        padding-left: 35px;
+        padding-right: 5px;
+    }
+    
+    .timeline-content h3 {
+        font-size: 1.1rem;
+        margin-bottom: 5px;
+    }
+    
+    .timeline-content p {
+        font-size: 0.8rem;
+        line-height: 1.4;
+    }
+    
+    .timeline-content span {
+        font-size: 0.75rem;
+    }
+}
+
+/* Para celulares muito pequenos */
+@media (max-width: 360px) {
+    .qualifications {
+        padding: 50px 2% 25px;
+    }
+    
+    .title {
+        font-size: 1.3rem;
+    }
+    
+    .timeline-content {
+        padding-left: 30px;
+    }
+    
+    .timeline-content h3 {
+        font-size: 1rem;
+    }
+    
+    .timeline-content p {
+        font-size: 0.75rem;
+    }
+}
