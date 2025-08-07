@@ -112,7 +112,7 @@ function Qualifications() {
                             <div className="timeline-item right">
                                 <div className="timeline-content">
                                     <h3>Desenvolvedor Front-end</h3>
-                                    <p>Digital Aliner</p>
+                                    <p>Digital Aligner</p>
                                     <span>Mar. 2025 - Atual</span>
                                 </div>
                             </div>
